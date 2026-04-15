@@ -22,9 +22,8 @@ namespace Jellyfin.Server.Helpers;
 /// <summary>
 /// A class containing helper methods for server startup.
 /// </summary>
-public static class StartupHelpers
-{
-    private static readonly string[] _relevantEnvVarPrefixes = { "JELLYFIN_", "DOTNET_", "ASPNETCORE_" };
+public static class StartupHelpers {
+        private static readonly string[] _relevantEnvVarPrefixes = { "JELLYFIN_", "DOTNET_", "ASPNETCORE_" };
 
     /// <summary>
     /// Logs relevant environment variables and information about the host.
